@@ -31,5 +31,5 @@
     "jsxImportSource": "preact",
     "types": ["./types/global.d.ts"]
   },
-  "nodeModulesDir": true
+  "nodeModulesDir": "auto"
 }
