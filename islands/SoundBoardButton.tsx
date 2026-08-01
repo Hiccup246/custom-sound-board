@@ -41,6 +41,7 @@ export default function SoundClipButton({ src, name }: SoundClip) {
 
   return (
     <button
+      type="button"
       disabled={!audioLoaded}
       onClick={playAudio}
       className={`

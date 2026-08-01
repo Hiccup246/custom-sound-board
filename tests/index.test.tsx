@@ -7,10 +7,6 @@ import {
 } from "https://deno.land/std@0.168.0/testing/bdd.ts";
 import { soundClipDirectories, soundClipPaths } from "@/routes/index.tsx";
 
-const sortBySoundClipName = (a: SoundClip, b: SoundClip) => {
-  return a.name > b.name ? 1 : -1;
-};
-
 describe("soundClipDirectories", () => {
   beforeEach(async () => {
     await Deno.mkdir("dir1");
