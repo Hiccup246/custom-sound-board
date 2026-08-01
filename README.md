@@ -16,7 +16,7 @@ A project allowing custom sound bites to be played
 This project represents a custom sound board allowing mp3 files to be displayed
 and played within a browser.
 
-The project itself is built using the <b> [Fre$h](https://fresh.deno.dev/)</b>
+The project itself is built using the <b> [Fre$h](https://usefresh.dev/)</b>
 framework which is yet another modern javascript framework built upon <b>
 [Deno](https://deno.com/deploy)</b> (an alternative to
 [Node.js](https://nodejs.org/en/)).
@@ -37,7 +37,7 @@ you see is what you get" (WYSIWYG) in that:
 
 ### Understanding the project structure
 
-This project is built using <b> [Fre$h](https://fresh.deno.dev/)</b> and follows
+This project is built using <b> [Fre$h](https://usefresh.dev/)</b> and follows
 its island architecture. This means that heavily interactive components are
 located within the `islands` directory and largely static components are found
 within the `components` directory.
@@ -73,11 +73,17 @@ cloning the repository you can then navigate to the root of the project and run
 the following command.
 
 ```
-deno task start
+deno task dev
 ```
 
-This will begin a development server, watch the project directory and restart as
-necessary.
+This will begin a Vite-powered development server with hot module reloading.
+
+To build and run a production copy of the site:
+
+```
+deno task build
+deno task start
+```
 
 <br>
 

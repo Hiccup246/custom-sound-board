@@ -1,13 +1,12 @@
+import { page } from "fresh";
 import { SoundBoardFooter } from "@/components/SoundBoardFooter.tsx";
 import { HeadElement } from "@/components/HeadElement.tsx";
 import SoundBoard from "@/islands/SoundBoard.tsx";
-import { Handlers, PageProps } from "$fresh/server.ts";
+import { define } from "@/utils.ts";
 
-export const handler: Handlers<
-  { soundClips: SoundClip[]; soundClipDirs: string[] }
-> = {
-  async GET(req, ctx) {
-    const url = new URL(req.url);
+export const handler = define.handlers({
+  async GET(ctx) {
+    const url = new URL(ctx.req.url);
 
     if (url.hostname == "custom-sound-board.com") {
       return Response.redirect("https://www.custom-sound-board.com", 308);
@@ -15,9 +14,9 @@ export const handler: Handlers<
 
     const soundClips = await soundClipPaths("./static/sound-clips");
     const soundClipDirs = await soundClipDirectories("./static/sound-clips");
-    return ctx.render({ soundClips, soundClipDirs });
+    return page({ soundClips, soundClipDirs });
   },
-};
+});
 
 export async function soundClipPaths(
   currentPath: string,
@@ -66,9 +65,7 @@ export async function soundClipDirectories(
   return soundClipDirs;
 }
 
-export default function Home(
-  { data }: PageProps<{ soundClips: SoundClip[]; soundClipDirs: string[] }>,
-) {
+export default define.page<typeof handler>(function Home({ data }) {
   return (
     <div class="flex flex-col">
       <HeadElement />
@@ -79,4 +76,4 @@ export default function Home(
       <SoundBoardFooter />
     </div>
   );
-}
+});

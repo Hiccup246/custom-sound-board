@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-*: initial;
+
+  --color-dark-black: hsl(207, 30%, 4%);
+  --color-dark-grey: #151a1e;
+  --color-light-grey-dark: #2a2e32;
+  --color-dark-grey-bd: #1c2126;
+  --color-light-grey: rgb(3, 43, 58);
+  --color-dark-teal: #032b3a;
+  --color-teal: #86f3df;
+  --color-soft-cyan: #2aa198;
+  --color-soft-white: rgb(232, 235, 237);
+  --color-soft-grey: rgb(164, 168, 173);
+  --color-white: #ffffff;
+  --color-light-pink: #fcf1ec;
+  --color-black: #000000;
+  --color-lightest-grey: #dbdbdb;
+  --color-current: currentColor;
+
+  --grid-template-columns-soundboard: repeat(auto-fill, 160px);
+}
+
+@layer base {
+  :root {
+    --header-height: 10rem;
+  }
+
+  input[type="search"]::-webkit-search-cancel-button {
+    /* Remove default */
+    -webkit-appearance: none;
+  }
+
+  .toggle-wrapper:has(input:checked) > .dot {
+    transform: translateX(100%);
+  }
+}

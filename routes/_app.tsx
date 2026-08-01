@@ -1,5 +1,6 @@
-import { type PageProps } from "$fresh/server.ts";
-export default function App({ Component }: PageProps) {
+import { define } from "@/utils.ts";
+
+export default define.page(function App({ Component }) {
   return (
     <html lang="en">
       <head>
@@ -38,7 +39,6 @@ export default function App({ Component }: PageProps) {
         <link rel="canonical" href="https://www.custom-sound-board.com/" />
         <link rel="manifest" href="/site.webmanifest" />
         <link href="https://www.custom-sound-board.com/" rel="publisher" />
-        <link rel="stylesheet" href="./styles.css" />
         <script src="/themeLoader.js"></script>
       </head>
       <body class="dark:bg-dark-black dark:text-white bg-light-pink text-black">
@@ -48,4 +48,4 @@ export default function App({ Component }: PageProps) {
       </body>
     </html>
   );
-}
+});
