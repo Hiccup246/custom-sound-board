@@ -10,6 +10,7 @@
     "jsr:@fresh/plugin-vite@^1.1.2": "1.1.2",
     "jsr:@std/bytes@^1.0.6": "1.0.6",
     "jsr:@std/dotenv@~0.225.5": "0.225.7",
+    "jsr:@std/dotenv@~0.225.7": "0.225.7",
     "jsr:@std/encoding@^1.0.10": "1.0.11",
     "jsr:@std/encoding@^1.0.11": "1.0.11",
     "jsr:@std/fmt@^1.0.7": "1.0.10",
@@ -101,7 +102,7 @@
         "jsr:@deno/loader@0.4",
         "jsr:@fresh/core@2",
         "jsr:@fresh/core@^2.3.3",
-        "jsr:@std/dotenv",
+        "jsr:@std/dotenv@~0.225.5",
         "jsr:@std/fmt@^1.0.7",
         "jsr:@std/media-types@1",
         "jsr:@std/path@1",
@@ -1485,12 +1486,15 @@
     "https://deno.land/std@0.216.0/dotenv/parse.ts": "a49ed243bd62ec26f38614042cda4e5e3a47b18337c93b0f9f8556a5c918884b",
     "https://deno.land/std@0.216.0/dotenv/stringify.ts": "0047ad7068289735d08964046aea267a750c141b494ca0e38831b89be6c020c2",
     "https://esm.sh/howler@2.2.3": "07307e694294920a7777fc88c1765be4062e4af49615892d3cd73810d01d2c65",
-    "https://esm.sh/howler@2.2.3/denonext/howler.mjs": "92568462336692ba8515afa5d163077cfe8e48c85a1948bd614f360d68b437e7"
+    "https://esm.sh/howler@2.2.3/denonext/howler.mjs": "92568462336692ba8515afa5d163077cfe8e48c85a1948bd614f360d68b437e7",
+    "https://esm.sh/howler@2.2.4": "40caa841bca1f219390258384773a4059e9c007590f8c8c2b961e34b6b86eb3c",
+    "https://esm.sh/howler@2.2.4/denonext/howler.mjs": "bfae3805bb53285c0d413886b160d914184e84a73fb92c1be97491b6e02f1240"
   },
   "workspace": {
     "dependencies": [
       "jsr:@fresh/core@^2.3.3",
       "jsr:@fresh/plugin-vite@^1.1.2",
+      "jsr:@std/dotenv@~0.225.7",
       "npm:@preact/signals@^2.9.0",
       "npm:@tailwindcss/vite@^4.1.12",
       "npm:@types/babel__core@^7.20.5",
