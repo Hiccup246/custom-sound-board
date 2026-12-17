@@ -39,9 +39,11 @@
     "npm:@remix-run/node-fetch-server@0.12": "0.12.0",
     "npm:@tailwindcss/vite@^4.3.5": "4.3.5_vite@7.3.8",
     "npm:@types/babel__core@^7.20.5": "7.20.5",
+    "npm:@types/howler@^2.2.12": "2.2.13",
     "npm:esbuild-wasm@~0.25.11": "0.25.12",
     "npm:esbuild@0.25.7": "0.25.7",
     "npm:esbuild@~0.25.5": "0.25.12",
+    "npm:howler@2.2.4": "2.2.4",
     "npm:preact-render-to-string@^6.6.3": "6.8.4_preact@10.29.8",
     "npm:preact@^10.28.2": "10.29.8_preact-render-to-string@6.8.4",
     "npm:preact@^10.29.1": "10.29.8_preact-render-to-string@6.8.4",
@@ -1084,6 +1086,9 @@
     "@types/estree@1.0.11": {
       "integrity": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg=="
     },
+    "@types/howler@2.2.13": {
+      "integrity": "sha512-40+EBjqIHHrC4VShlz/7i0lBUsE3QkgzZinQQji74Hd8sBkJZUBaT7LWFLK6rcabsDOOQpoMbEJvtaFQwxOu/g=="
+    },
     "baseline-browser-mapping@2.11.44": {
       "integrity": "sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==",
       "bin": true
@@ -1252,6 +1257,9 @@
     },
     "graceful-fs@4.2.12": {
       "integrity": "sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw=="
+    },
+    "howler@2.2.4": {
+      "integrity": "sha512-iARIBPgcQrwtEr+tALF+rapJ8qSc+Set2GJQl7xT1MQzWaVkFebdJhR3alVlSiUf5U7nAANKuj3aWpwerocD5w=="
     },
     "jiti@2.7.0": {
       "integrity": "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==",
@@ -1480,24 +1488,13 @@
       "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g=="
     }
   },
-  "redirects": {
-    "https://esm.sh/@types/howler@~2.2.12/index.d.ts": "https://esm.sh/@types/howler@2.2.13/index.d.ts"
-  },
   "remote": {
     "https://deno.land/std@0.168.0/fmt/colors.ts": "03ad95e543d2808bc43c17a3dd29d25b43d0f16287fe562a0be89bf632454a12",
     "https://deno.land/std@0.168.0/testing/_diff.ts": "a23e7fc2b4d8daa3e158fa06856bedf5334ce2a2831e8bf9e509717f455adb2c",
     "https://deno.land/std@0.168.0/testing/_format.ts": "cd11136e1797791045e639e9f0f4640d5b4166148796cad37e6ef75f7d7f3832",
     "https://deno.land/std@0.168.0/testing/_test_suite.ts": "2d07073d5460a4e3ec50c55ae822cd9bd136926d7363091379947fef9c73c3e4",
     "https://deno.land/std@0.168.0/testing/asserts.ts": "51353e79437361d4b02d8e32f3fc83b22231bc8f8d4c841d86fd32b0b0afe940",
-    "https://deno.land/std@0.168.0/testing/bdd.ts": "9c2cd8473968e14fa8fe29f261c607aac0350ab5a63bc4f5650b8d1554372c5f",
-    "https://deno.land/std@0.216.0/dotenv/load.ts": "587b342f0f6a3df071331fe6ba1c823729ab68f7d53805809475e486dd4161d7",
-    "https://deno.land/std@0.216.0/dotenv/mod.ts": "0180eaeedaaf88647318811cdaa418cc64dc51fb08354f91f5f480d0a1309f7d",
-    "https://deno.land/std@0.216.0/dotenv/parse.ts": "a49ed243bd62ec26f38614042cda4e5e3a47b18337c93b0f9f8556a5c918884b",
-    "https://deno.land/std@0.216.0/dotenv/stringify.ts": "0047ad7068289735d08964046aea267a750c141b494ca0e38831b89be6c020c2",
-    "https://esm.sh/howler@2.2.3": "07307e694294920a7777fc88c1765be4062e4af49615892d3cd73810d01d2c65",
-    "https://esm.sh/howler@2.2.3/denonext/howler.mjs": "92568462336692ba8515afa5d163077cfe8e48c85a1948bd614f360d68b437e7",
-    "https://esm.sh/howler@2.2.4": "40caa841bca1f219390258384773a4059e9c007590f8c8c2b961e34b6b86eb3c",
-    "https://esm.sh/howler@2.2.4/denonext/howler.mjs": "bfae3805bb53285c0d413886b160d914184e84a73fb92c1be97491b6e02f1240"
+    "https://deno.land/std@0.168.0/testing/bdd.ts": "9c2cd8473968e14fa8fe29f261c607aac0350ab5a63bc4f5650b8d1554372c5f"
   },
   "workspace": {
     "dependencies": [
@@ -1507,6 +1504,8 @@
       "npm:@preact/signals@^2.12.0",
       "npm:@tailwindcss/vite@^4.3.5",
       "npm:@types/babel__core@^7.20.5",
+      "npm:@types/howler@^2.2.12",
+      "npm:howler@2.2.4",
       "npm:preact@^10.29.8",
       "npm:tailwindcss@^4.3.5",
       "npm:vite@^7.3.8"
