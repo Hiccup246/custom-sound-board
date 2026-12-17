@@ -23,7 +23,12 @@ export async function soundClipPaths(
 ): Promise<SoundClip[]> {
   const soundClips: SoundClip[] = [];
 
-  for await (const dirEntry of Deno.readDir(currentPath)) {
+  // readDir order is filesystem dependent, so sort for a stable result.
+  const dirEntries = (await Array.fromAsync(Deno.readDir(currentPath))).sort(
+    (a, b) => a.name.localeCompare(b.name),
+  );
+
+  for (const dirEntry of dirEntries) {
     const dirEntryName = dirEntry.name;
     const entryPath = `${currentPath}/${dirEntry.name}`;
 
